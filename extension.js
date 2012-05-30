@@ -32,7 +32,7 @@ let screenOff;
 function enable() {
     screenOff = new ScreenOff();
     let _children = Main.panel._leftBox.get_children();
-    Main.panel._leftBox.insert_actor(screenOff._button, _children.length - 1);
+    Main.panel._leftBox.insert_child_at_index(screenOff._button, _children.length - 1);
 }
 
 function disable() {
