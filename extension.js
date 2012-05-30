@@ -15,7 +15,6 @@ ScreenOff.prototype = {
     _init: function() {
         PanelMenu.SystemStatusButton.prototype._init.call(this, 'start-here');
         this._button = new St.Button();
-        this._button.set_tooltip_text('Click me to turn the screen off!');
         this._button.set_child(new St.Icon({
             icon_name: 'process-stop',
             icon_type: St.IconType.FULLCOLOR,
