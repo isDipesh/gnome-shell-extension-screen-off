@@ -11,7 +11,7 @@ Homepage:
 
 **Installation Instructions:**
 
-Download:
+Download:  
 `cd ~/.local/share/gnome-shell/extensions`  
 `git clone https://bitbucket.org/xtranophilist/gnome-shell-extension-screen-off.git`  
 `mv gnome-shell-extension-screen-off/ screen-off@xtranophilist`  
