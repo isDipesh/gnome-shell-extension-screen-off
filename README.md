@@ -13,8 +13,8 @@ Homepage:
 
 Download:
 `cd ~/.local/share/gnome-shell/extensions`  
-git clone https://bitbucket.org/xtranophilist/gnome-shell-extension-screen-off.git`  
-mv gnome-shell-extension-screen-off/ screen-off@xtranophilist`  
+`git clone https://bitbucket.org/xtranophilist/gnome-shell-extension-screen-off.git`  
+`mv gnome-shell-extension-screen-off/ screen-off@xtranophilist`  
 
 Restart Gnome:
 Alt+F2 to open run command prompt
