@@ -14,7 +14,7 @@ Homepage:
 Download:
 ```bash
 cd ~/.local/share/gnome-shell/extensions
-git clone https://bitbucket.org/xtranophilist/gnome-shell-extension-screen-off.git
+git clone https://github.com/isDipesh/gnome-shell-extension-screen-off.git
 mv gnome-shell-extension-screen-off/ screen-off@isdipesh
 ```
 
